@@ -529,7 +529,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[Sourcerer](https://github.com/st3v3nmw/sourcerer-mcp)** - MCP for semantic code search & navigation that reduces token waste
 - **[spm-mcp](https://github.com/simpleswift/spm-mcp)** - iOS Swift Package Manager server written in Swift
 - \*\*[Spotify Player](https://github.com/vsaez/mcp-spotify-player) – Control Spotify playback, queue, volume and playlists from Claude/Cursor via MCP. (Python)
-- **[StudioSphere Pulse](https://github.com/notpaulb/Pulse)** - Hosted audio intelligence MCP server for waveform, BPM, and key analysis from audio URLs. Structure and chord analysis are marked as coming soon.
+- **[StudioSphere Pulse](https://github.com/notpaulb/studiosphere-pulse-mcp)** - Hosted audio intelligence MCP server for waveform, BPM, and key analysis from audio URLs. Structure and chord analysis are marked as coming soon.
 - **[SQLite](https://github.com/panasenco/mcp-sqlite)** - MCP server for SQLite files. Supports Datasette-compatible metadata!
 - **[Squad AI](https://github.com/the-basilisk-ai/squad-mcp)** – Product‑discovery and strategy platform integration. Create, query and update opportunities, solutions, outcomes, requirements and feedback from any MCP‑aware LLM.
 - **[Storyblok](https://github.com/Kiran1689/storyblok-mcp-server)** - Storyblok MCP server enables your AI assistants to directly access and manage your Storyblok spaces, stories, components, assets, workflows, and more.
